@@ -1,0 +1,1 @@
+4jMarte Draft ("Engineering without Boundary"), a complete, self-contained industrial automation and CAD diagramming studio in a single HTML file with a dark-mode engineering interface, interactive SVG canvas, live orthogonal/straight/fiber-optic routing, searchable stencil library, properties inspector, undo/redo history, and full .drawio XML import/export.
